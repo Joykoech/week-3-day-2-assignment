@@ -1,0 +1,25 @@
+{
+  "name": "week-3-day-2-assignment",
+  "version": "1.0.0",
+  "description": "Week 3 Day 2 Assignment: Callbacks, Promises, Async/Await, Promise concurrency, and Retry with exponential backoff",
+  "main": "callbacks-to-async.js",
+  "type": "commonjs",
+  "scripts": {
+    "task1": "node callbacks-to-async.js",
+    "task2": "node race.js",
+    "task3": "node retry.js",
+    "bonus": "node rate-limiter.js",
+    "start": "node callbacks-to-async.js"
+  },
+  "keywords": [
+    "javascript",
+    "promises",
+    "async-await",
+    "callbacks",
+    "retry",
+    "exponential-backoff",
+    "rate-limiter"
+  ],
+  "author": "",
+  "license": "ISC"
+}
